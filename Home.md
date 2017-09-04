@@ -1,3 +1,0 @@
-# Gramtools
-
-About...
