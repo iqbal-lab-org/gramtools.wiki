@@ -1,13 +1,4 @@
-| dataset                | # variant sites | # bases |
-|------------------------|-----------------|---------|
-| pf (ellen+cortex, min freq 5% + 1%)                     |                 |         |
-| tb  (min freq 1%, 5%)                   |                 |         |
-| human                  |                 |         |
-huiman resit
-| Chr10_div_in_msp34_prg pf gene |                 |         |
-| ebola                  |                 |         |
-HIV 
-yeast 
-drosophila
-
-Extra columns: comments, and min allele frequency for SNPs
+| dataset                | # variant sites | # bases | Comments |
+|------------------------|-----------------|---------|----------|
+| pf                     |    2444472      | 24Mb    |Cortex SNPs/indels from 2498 global Pf, plus 2 genes DBLMSP1 + 2.
+| pf_wabi                |  44439          | 24Mb    | For comparison, version used in WABI paper |
