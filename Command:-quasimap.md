@@ -39,11 +39,11 @@ The following example consists of two sites. The first site consist of two allel
 	]
 }
 ```
-The third allele of the second site consists of five bases and therefore five counts: `[2, 2, 0, 1, 3]`.
-
+The third allele of the second site consists of five bases and therefore five counts:
 ```python
-first_site = data["allele_base_counts"][0]
-second_site = data["allele_base_counts"][1]
+sites = data["allele_base_counts"]
+first_site = sites[0]
+second_site = sites[1]
 
 assert second_site[2] == [2, 2, 0, 1, 3]
 ```
