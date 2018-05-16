@@ -16,12 +16,13 @@ The PRG is contained with the gram directory which is generated using the gramto
 # Output
 The files described in this section are generated and stored within the directory specified by `--run-directory`.
 
-#### allele_base_coverage.json
+## Allele base counts
+Filename: `allele_base_coverage.json`
 This file contains per base coverage counts for alleles.
 
 Consider a read which maps exactly to the PRG and overlaps some number of allele bases. Allele base counts are incremented for every overlapping read. This file contains separate counts for each allele base.
 
-##### Example
+#### Example
 The following example consists of two sites. The first site consist of two alleles and the second site consists of three alleles.
 
 ```JSON
@@ -47,3 +48,45 @@ second_site = sites[1]
 
 assert second_site[2] == [2, 2, 0, 1, 3]
 ```
+## Grouped allele counts
+Filename: `grouped_allele_counts.json`
+
+#### Example
+```json
+{
+	"grouped_allele_counts": {
+		"site_counts": [
+			{
+				"0": 10,
+				"1": 3,
+				"14": 10
+			},
+			{
+				"3": 30,
+				"2": 2,
+				"14": 1
+			}
+		],
+		"allele_groups": {
+			"0": [0, 2],
+			"1": [0, 2, 3],
+			"2": [0, 2, 4],
+			"3": [2, 5],
+			"14": [7, 8]
+		}
+	}
+}
+```
+
+```python
+grouped_allele_counts = data["grouped_allele_counts"]
+
+sites = grouped_allele_counts["site_counts"]
+allele_groups = grouped_allele_counts["allele_groups"]
+
+site = sites[0]
+for allele_group_id, count in site.iter():
+	allele_ids = allele_groups[allele_group_id]
+        print(allele_ids, count)
+```
+
