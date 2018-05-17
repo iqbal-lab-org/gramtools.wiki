@@ -91,6 +91,22 @@ for allele_group_id, count in site.iter():
         print(allele_ids, count)
 ```
 
+## Allele sum coverage
+Filename: `allele_sum_coverage`
+
+This file contains coverage information for each allele within the PRG. 
+
+Each row (line) represents a variant site within the PRG. Each column (space separated within a single line) represents allele coverage counts.
+
+#### Example
+```
+0 0 0
+1 0
+0 3
+```
+This example describes the coverage information for three sites. The first site consists of three alleles. The second and third sites both consist of two alleles each.
+Read mapping instances have overlapped the first allele of the second site once (hence: 1). Similarly, read mapping instances have overlapped the second allele of the third site three times.
+
 ## Report
 Filename: `report.json`
 
