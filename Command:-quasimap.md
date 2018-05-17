@@ -52,6 +52,8 @@ assert second_site[2] == [2, 2, 0, 1, 3]
 ## Grouped allele counts
 Filename: `grouped_allele_counts.json`
 
+Consider a single read with maps exactly to the PRG multiple times. Lets refer to each distinct mapping of single read as a "mapping instance". When two different mapping instances overlap a common site, the overlapped alleles are grouped together. Then, mapping coverage counts are aggregated for each allele group.
+
 #### Example
 ```json
 {
