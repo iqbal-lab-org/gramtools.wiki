@@ -18,6 +18,7 @@ The files described in this section are generated and stored within the director
 
 ## Allele base counts
 Filename: `allele_base_coverage.json`
+
 This file contains per base coverage counts for alleles.
 
 Consider a read which maps exactly to the PRG and overlaps some number of allele bases. Allele base counts are incremented for every overlapping read. This file contains separate counts for each allele base.
@@ -90,3 +91,14 @@ for allele_group_id, count in site.iter():
         print(allele_ids, count)
 ```
 
+## Report
+Filename: `report.json`
+
+This file contains meta information about the run.
+
+Meta information includes:
+* start and end timestamps
+* command stdout
+* paths of data files used during the command
+* hashes of data files used during the command
+* gramtools version report
