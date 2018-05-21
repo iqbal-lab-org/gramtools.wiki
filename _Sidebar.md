@@ -1,6 +1,9 @@
 # Overview
 
 # Commands
-[[quasimap]]
+[[quasimap|Commands:-quasimap]]
 
 # Benchmarks
+[[datasets|Benchmarks:-datasets]]
+
+[[runtimes|Benchmarks:-runtimes]]
