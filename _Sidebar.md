@@ -1,6 +1,8 @@
 # Overview
 
 # Commands
+[[build|Commands:-build]]
+
 [[quasimap|Commands:-quasimap]]
 
 # Benchmarks
