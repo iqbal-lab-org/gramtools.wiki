@@ -1,4 +1,3 @@
-### Build graph
 ```gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --max-read-length 150```
 
 | parameter           | description                                                     |
