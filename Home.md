@@ -7,3 +7,4 @@ Gramtools builds a directed acyclical graph (DAG) of genetic variation from a po
 Future work will extend functionality to support the following:
 * diploid support
 * mixed ploidy support.
+* Incorporating novel variant discovery
