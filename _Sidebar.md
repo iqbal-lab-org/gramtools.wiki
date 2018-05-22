@@ -1,9 +1,9 @@
 # Overview
 
 # Commands
-[[infer|Commands:-infer]]
-
 [[build|Commands:-build]]
+
+[[infer|Commands:-infer]]
 
 [[quasimap|Commands:-quasimap]]
 
