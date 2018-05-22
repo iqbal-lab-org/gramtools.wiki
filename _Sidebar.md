@@ -1,4 +1,4 @@
-# Overview
+[Home](https://github.com/iqbal-lab-org/gramtools/wiki)
 
 # Commands
 [[build|Commands:-build]]
