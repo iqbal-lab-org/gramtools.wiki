@@ -3,9 +3,9 @@
 # Commands
 [[build|Commands:-build]]
 
-[[infer|Commands:-infer]]
-
 [[quasimap|Commands:-quasimap]]
+
+[[infer|Commands:-infer]]
 
 # Benchmarks
 [[datasets|Benchmarks:-datasets]]
