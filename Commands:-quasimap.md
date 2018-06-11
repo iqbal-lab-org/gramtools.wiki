@@ -4,7 +4,9 @@ The PRG is contained with the gram directory which is generated using the gramto
 
 # Usage
 
-```gramtools quasimap --gram-directory ./gram --reads ./reads```
+```
+gramtools quasimap --gram-directory ./gram --reads ./reads
+```
 
 | parameter          | description                                                                         |
 |--------------------|-------------------------------------------------------------------------------------|
