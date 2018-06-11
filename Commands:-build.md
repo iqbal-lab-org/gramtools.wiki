@@ -1,4 +1,10 @@
-```gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --max-read-length 150```
+This command generates a Population Reference Graph (PRG) and other supporting data structures.
+
+# Usage
+
+```
+gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --max-read-length 150
+```
 
 | parameter           | description                                                     |
 |---------------------|-----------------------------------------------------------------|
