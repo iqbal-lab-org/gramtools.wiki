@@ -7,6 +7,8 @@
 
 [[infer|Commands:-infer]]
 
+[[discover|Commands:-discover]]
+
 # Benchmarks
 [[datasets|Benchmarks:-datasets]]
 
