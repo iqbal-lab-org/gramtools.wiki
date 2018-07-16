@@ -1,5 +1,4 @@
-
-# Infer
+# Usage
 ```
 gramtools infer --gram-directory ./gram --mean-depth 20 --error-rate 0.01 --quasimap-directory ./1519293469_ksize15 --output ./out.fasta
 ```
