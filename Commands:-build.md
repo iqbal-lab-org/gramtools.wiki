@@ -11,5 +11,5 @@ gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --ma
 | `--gram-directory`  | output directory for gramtools build files (created if missing)                        |
 | `--vcf`             | input variant call file detailing genetic variants                                     |
 | `--reference`       | generic reference genome which compliments the VCF                                     |
-| `--prg`             | a Population Reference Genome file (avoids the need for `--vcf` and `--reference`)     |
+| `--prg`             | a Population Reference Graph file (avoids the need for `--vcf` and `--reference`)      |
 | `--max-read-length` | maximum read length used during the `quasimap` command                                 |
