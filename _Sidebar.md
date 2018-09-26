@@ -13,3 +13,5 @@
 [[datasets|Benchmarks:-datasets]]
 
 [[runtimes|Benchmarks:-runtimes]]
+
+[[build plasmodium|Benchmarks:-build-plasmodium]]
