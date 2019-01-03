@@ -91,6 +91,8 @@ Consider a single read with maps exactly to the PRG multiple times. Lets refer t
 				"<allele_group_id>": <count>,
 				...
 			},
+                        <site_index>,
+                        ...
 		],
 		"allele_groups": {
 			"<allele_group_id>": [<allele_id>, ...],
