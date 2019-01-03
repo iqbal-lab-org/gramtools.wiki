@@ -83,6 +83,23 @@ Consider a single read with maps exactly to the PRG multiple times. Lets refer t
 }
 ```
 
+```json
+{
+	"grouped_allele_counts": {
+		"site_counts": [
+			{
+				"<allele_group_id>": <count>,
+				...
+			},
+		],
+		"allele_groups": {
+			"<allele_group_id>": [<allele_id>, ...],
+                        ...
+		}
+	}
+}
+```
+
 ```python
 grouped_allele_counts = data["grouped_allele_counts"]
 
