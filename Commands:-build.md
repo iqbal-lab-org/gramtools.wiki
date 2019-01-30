@@ -5,6 +5,7 @@ This command generates a Population Reference Graph (PRG) and other supporting d
 ```
 gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --max-read-length 150
 ```
+**Note**: if the vcf contains overlapping records, the later overlapping portions are ignored.
 
 | parameter           | description                                                                            |
 |---------------------|----------------------------------------------------------------------------------------|
