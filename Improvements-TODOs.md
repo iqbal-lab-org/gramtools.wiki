@@ -7,4 +7,4 @@
 
 ## Read filtering
 
-* Bloom filter on kmers in (variant sites of) prg; then reads must have all kmers of filter to get mapped
+* Bloom filter on kmers in (variant sites of) prg; then reads must have all constituent kmers in filter, to get mapped
