@@ -9,7 +9,18 @@
 
 * Bloom filter on kmers in (variant sites of) prg; then reads must have all constituent kmers in filter, to get mapped
 
+## Indexing
+
+* Rework on indexing only kmers overlapping variant sites (with max read size context)
+
+## Mapping
+
+* Singleton intervals: directly get the bwt character rather than double rank query it
+* SearchState: Maybe, don't record allele/site combinations traversed, and do a round of forward mapping for successfully mapped reads, afterwards.
+
+
 ## Grouped alleles representation
+
 	1. Represent as a set-trie (see https://hal.inria.fr/hal-01506780/document)
 		Implementations are already available, but not in C++:
 			Java: https://github.com/SmartDataAnalytics/TagMap
