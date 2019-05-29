@@ -15,9 +15,9 @@
 
 ## Mapping
 
-* Singleton intervals: directly get the bwt character rather than double rank query it
+* **Singleton intervals**: directly get the bwt character rather than double rank query it
 * SearchState: Maybe, don't record allele/site combinations traversed, and do a round of forward mapping for successfully mapped reads, afterwards.
-
+* **concurrent querying** of alternate alleles in the same site; they are postfixed with the same even site marker. Later (when end read or encounter site entry boundary), we can record site/allele combo ids.
 
 ## Grouped alleles representation
 
