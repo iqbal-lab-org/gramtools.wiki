@@ -19,7 +19,12 @@
 * SearchState: Maybe, don't record allele/site combinations traversed, and do a round of forward mapping for successfully mapped reads, afterwards.
 * **concurrent querying** of alternate alleles in the same site; they are postfixed with the same even site marker. Later (when end read or encounter site entry boundary), we can record site/allele combo ids.
 
-## Grouped alleles representation
+## Data structures
+
+* Assign each (seen) Marker/Allele ID combination a unique ID, and store that in each `SearchState`
+* Use  `std::vector` not `std::list` for variant site paths, to avoid 64-bit pointer overhead. Maybe convert from list to vector after kmer is indexed; and convert from vector to list for quasimapping. Further, the vector can be stored compressed and only `SearchState`s relevant for a given read be decompressed at quasimap.
+
+# Grouped alleles representation
 
 	1. Represent as a set-trie (see https://hal.inria.fr/hal-01506780/document)
 		Implementations are already available, but not in C++:
