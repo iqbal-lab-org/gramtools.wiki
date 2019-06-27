@@ -23,6 +23,7 @@
 
 * Assign each (seen) Marker/Allele ID combination a unique ID, and store that in each `SearchState`
 * Use  `std::vector` not `std::list` for variant site paths, to avoid 64-bit pointer overhead. Maybe convert from list to vector after kmer is indexed; and convert from vector to list for quasimapping. Further, the vector can be stored compressed and only `SearchState`s relevant for a given read be decompressed at quasimap.
+* `SearchState::variant_site_path`s can all be store in a vector of `VariantSitePath`, and in `SearchState` we would store only a `uint32_t` to the id of its respective `variant_site_path`. This is useful only if many `SearchState`s have exactly the same `variant_site_path`.
 
 # Grouped alleles representation
 
