@@ -12,6 +12,7 @@
 ## Indexing
 
 * Rework on indexing only kmers overlapping variant sites (with max read size context)
+* [Infer kmer-size for the index] Analyse the PRG string and find the most dense region and infer the kmer size with a number of paths that it is possible to enumerate
 
 ## Mapping
 
