@@ -5,18 +5,18 @@ The PRG is contained with the gram directory which is generated using the gramto
 # Usage
 
 ```
-gramtools quasimap --gram-directory ./gram --reads ./reads
+gramtools quasimap --gram-directory ./gram --run-dir ./run --reads ./reads
 ```
 
 | parameter          | description                                                                         |
 |--------------------|-------------------------------------------------------------------------------------|
 | `--gram-directory` | `build` command output directory                                                    |
-| `--reads`          | input read samples fastq file (parameter can be used multiple times)                |
-| `--output-directory`  | output directory for generated coverage files; default: `./gram/quasimap_outputs`|
+| `--run-dir`        | Directory where outputs from `quasimap`, `infer, and `discover` will all go.
+| `--reads`          | input read samples fastq/sam/bam file (parameter can be used multiple times)                |
 | `--max-threads=1`  | number of OpenMP threads to use                                                     |
 
 # Output
-The files described in this section are generated and stored within the directory specified by `--output-directory`.
+The files described in this section are generated and stored within the directory specified by `--run-dir`.
 
 ## Allele base counts
 Filename: `allele_base_coverage.json`
