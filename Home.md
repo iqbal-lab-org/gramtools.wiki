@@ -1,11 +1,10 @@
 Welcome to the **gramtools** wiki!
 
 # Overview
-Gramtools builds a directed acyclical graph (DAG) of genetic variation from a population of genomes. Given sequence data from a haploid individual, alleles on the graph are annotated with coverage information. A personalized reference for the sample being studied can then be inferred from the annotated graph. The infered reference is the closest recombinant of genomes in the graph.
+Gramtools builds a directed acyclical graph (DAG) of genetic variation from a population of genomes. Given sequence data from a haploid or diploid individual, alleles on the graph are annotated with coverage information. A personalized reference for the sample being studied can then be inferred from the annotated graph. The infered reference is the closest recombinant of genomes in the graph.
 
 # Future Enhancements
 Future work will extend functionality to support the following:
-* diploid inference
 * mixed ploidy inference
 * novel variant discovery.
 
@@ -17,15 +16,15 @@ Future work will extend functionality to support the following:
 
 #### 2. Build
 ```
-$ gramtools build --gram-directory ./gram --vcf ./sites_vcf.sorted --reference ./NC_000962.2_modified.fasta
+$ gramtools build --all-kmers --gram-dir ./gram --vcf ./vcf_file.vcf --reference ./NC_000962.2_modified.fasta
 ```
 
 #### 3. Quasimap
 ```
-$ gramtools quasimap --gram-directory ./gram --reads ./random_simulated_reads --output-directory ./quasimap_output
+$ gramtools quasimap --gram-dir ./gram --run-dir ./run --reads ./random_simulated_reads
 ```
 
 #### 4. Infer personal reference
 ```
-$ gramtools infer --gram-directory ./gram --mean-depth 20 --error-rate 0.01 --quasimap-directory ./quasimap_output --output-fasta ./personal_reference.fasta
+$ gramtools infer --run-dir ./run
 ```
