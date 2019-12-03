@@ -16,5 +16,5 @@
 
 [[build plasmodium|Benchmarks:-build-plasmodium]]
 
-## TODOs
+## Developers
 [TODOs](https://github.com/iqbal-lab-org/gramtools/wiki/Improvements-TODOs)
