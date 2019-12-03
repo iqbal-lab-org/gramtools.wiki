@@ -2,13 +2,14 @@ This command infers a single (haploid) path through the Population Reference Gra
 
 # Usage
 ```
-gramtools infer --gram-directory ./gram --mean-depth 20 --error-rate 0.01 --quasimap-directory ./1519293469_ksize15 --output ./out.fasta
+gramtools infer --run-dir ./run
 ```
 
 | parameter              | description                                                     |
 |------------------------|-----------------------------------------------------------------|
-| `--gram-directory`     | output directory for gramtools build files (created if missing) |
-| `--quasimap-directory` | quasimap run directory which contains coverage data             |
-| `--output`             | output fasta file path                                          |
-| `--mean-depth`         | mean coverage depth                                             |
-| `--error-rate`         | DNA base error rate                                             |
+| `--run-dir`            | directory specified in `quasimap` containing coverage files and which will contain the output vcf and fasta.             |
+
+## Options
+
+* `--mean-depth` : the expected depth of coverage at each variant site. By default, is the average coverage at each variant site found during `quasimap`
+* `--error-rate` : the expected per base sequencing error rate. By default, is estimated from the per-base quality in the reads given to `quasimap`.
