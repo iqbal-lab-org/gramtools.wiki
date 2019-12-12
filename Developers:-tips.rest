@@ -1,12 +1,25 @@
 Unit tests
 ############
 
-One easy way to run all unit tests is to issue
+
+
+Front-end
+``````````
 ::
-    python setup.py test
 
-This compiles the back-end in `cmake-build-debug` with `DCMAKE_BUILD_TYPE=DEBUG`, suitable for debugging, and runs the front-end and back-end tests.
+    python3 -m unittest
 
+from the root source dir.
+
+Front and back-end
+```````````````````
+::
+
+    python3 setup.py test
+
+from root source dir.
+
+This compiles the back-end in release mode, as distributed to users.
 Running it again will not recompile anything that has not changed.
 
 Code formatting
@@ -17,4 +30,4 @@ Code formatting
     pip install pre-commit
     pre-commit install
 
-Now a hook checks the python code is formatted in `Black <https://github.com/psf/black>`_ before ``git commit``.
+Now a hook checks the python code is formatted in `Black <https://github.com/psf/black>`_ when you ``git commit``.
