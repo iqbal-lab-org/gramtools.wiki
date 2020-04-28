@@ -2,15 +2,29 @@ This command generates a Population Reference Graph (PRG) and other supporting d
 
 # Usage
 
+## vcf and ref
 ```
-gramtools build --gram-directory ./gram --vcf ./vcf --reference ./reference --max-read-length 150
+gramtools build --gram_dir ./gram --vcf ./vcf --reference ./ref 
 ```
-**Note**: if the vcf contains overlapping records, the later overlapping portions are ignored.
+
+## prg and ref
+```
+gramtools build --gram_dir ./gram --prg ./prg --reference ./ref 
+```
+
+The prg can have been made using gramtools on a vcf and ref, or using [make_prg][make_prg] on a multiple sequence alignment.
+The latter allows for nested variation.
+
+
+# Params
 
 | parameter           | description                                                                            |
 |---------------------|----------------------------------------------------------------------------------------|
-| `--gram-directory`  | output directory for gramtools build files (created if missing)                        |
+| `--gram_dir`        | output directory for gramtools build files (created if missing)                        |
 | `--vcf`             | input variant call file detailing genetic variants                                     |
-| `--reference`       | generic reference genome which compliments the VCF                                     |
 | `--prg`             | a Population Reference Graph file (avoids the need for `--vcf` and `--reference`)      |
-| `--max-read-length` | maximum read length used during the `quasimap` command                                 |
+| `--ref`             | reference genome used for prg construction (--vcf) or validating the prg (--prg)       |
+| `--kmer_size`       | size of kmer for indexing the prg                                                      |
+
+
+[make_prg]: https://github.com/rmcolq/make_prg

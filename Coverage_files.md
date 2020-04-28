@@ -1,22 +1,4 @@
-This command generates coverage information given reads and a Population Reference Graph (PRG).
-
-The PRG is contained with the gram directory which is generated using the gramtools `build` command. Other supporting data structures are also contained within the gram directory.
-
-# Usage
-
-```
-gramtools quasimap --gram-directory ./gram --run-dir ./run --reads ./reads
-```
-
-| parameter          | description                                                                         |
-|--------------------|-------------------------------------------------------------------------------------|
-| `--gram-directory` | `build` command output directory                                                    |
-| `--run-dir`        | Directory where outputs from `quasimap`, `infer, and `discover` will all go.
-| `--reads`          | input read samples fastq/sam/bam file (parameter can be used multiple times)                |
-| `--max-threads=1`  | number of OpenMP threads to use                                                     |
-
-# Output
-The files described in this section are generated and stored within the directory specified by `--run-dir`.
+# Coverage files
 
 ## Allele base counts
 Filename: `allele_base_coverage.json`
@@ -130,14 +112,3 @@ Each row (line) represents a variant site within the PRG. Each column (space sep
 This example describes the coverage information for three sites. The first site consists of three alleles. The second and third sites both consist of two alleles each.
 Read mapping instances have overlapped the first allele of the second site once (hence: 1). Similarly, read mapping instances have overlapped the second allele of the third site three times.
 
-## Report
-Filename: `report.json`
-
-This file contains meta information about the run.
-
-Meta information includes:
-* start and end timestamps
-* command stdout
-* paths of data files used during the command
-* hashes of data files used during the command
-* gramtools version report

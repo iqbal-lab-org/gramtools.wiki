@@ -3,9 +3,7 @@
 # Commands
 [[build|Commands:-build]]
 
-[[quasimap|Commands:-quasimap]]
-
-[[infer|Commands:-infer]]
+[[genotype|Commands:-genotype]]
 
 [[discover|Commands:-discover]]
 

@@ -16,15 +16,10 @@ Future work will extend functionality to support the following:
 
 #### 2. Build
 ```
-$ gramtools build --all-kmers --gram-dir ./gram --vcf ./vcf_file.vcf --reference ./NC_000962.2_modified.fasta
+$ gramtools build --gram_dir ./gram --vcf ./vcf_file.vcf --ref ./NC_000962.2_modified.fasta
 ```
 
-#### 3. Quasimap
+#### 3. Genotype
 ```
-$ gramtools quasimap --gram-dir ./gram --run-dir ./run --reads ./random_simulated_reads
-```
-
-#### 4. Infer personal reference
-```
-$ gramtools infer --run-dir ./run
+$ gramtools genotype -i ./gram -o ./run --reads ./random_simulated_reads
 ```
