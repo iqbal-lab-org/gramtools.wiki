@@ -15,7 +15,7 @@ gramtools genotype -i ./gram -o ./run --reads ./reads
 | `-i`        | `build` command output directory |
 | `-o`            | output dir: see [output](#outputs)|
 | `--reads`          | input read samples fastq/sam/bam file(s) |
-| `--sample_id`      | id to use for sample, goes in [output][genotyping-files] files |
+| `--sample_id`      | id to use for sample, goes in [output](#genotyping-files) files |
 
 ## Options
 
@@ -37,6 +37,6 @@ Under directory ./run/genotype:
 
 Under directory ./run/coverage, coverage files describing the result of mapping the reads to the prg.
 
-They are described [here][Coverage_files.md]
+They are described [here](Coverage_files.md).
 
 

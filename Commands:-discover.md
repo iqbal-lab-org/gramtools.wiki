@@ -5,12 +5,13 @@ The variants discovered get rebased, ie expressed in terms of the VCF from `geno
 
 # Usage
 ```
-gramtools discover --i ./run
+gramtools discover -i ./run -o ./discover
 ```
 
 | parameter              | description                                                     |
 |------------------------|-----------------------------------------------------------------|
-| `--run_dir`            | Output directory specified in `genotype`                        |
+| `-i`            | Output directory from `genotype`                        |
+| `-o`            | Output directory for this command                        |
 
 
 [cortex]: https://github.com/iqbal-lab/cortex
