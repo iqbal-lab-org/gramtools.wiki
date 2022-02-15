@@ -1,3 +1,21 @@
+## Building a container
+
+### Docker
+
+We've been using quay.io (https://quay.io/repository/iqballab/gramtools?tab=info)
+to build and host containers, with builds triggered from github.
+
+If this fails (for eg due to docker pull rate limiting), can build and upload manually.
+From gramtools root directory:
+
+```sh
+sudo docker build -f ci/docker/Dockerfile -t gramtools .
+sudo docker run gramtools
+sudo docker ps -l ## Retrieve the container ID
+sudo docker commit <container_ID> quay.io/iqballab/gramtools:<gramtools_version>
+sudo docker push quay.io/iqballab/gramtools:<gramtools_version>
+```
+
 ## Running the unit tests
 
 ### Front-end
